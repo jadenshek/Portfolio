@@ -7,6 +7,12 @@ const routes = [
     name: "Home",
     component: Home,
   },
+  {
+    path: "/aoc/:year/:day",
+    name: "AOC",
+    component: () => import("../views/AOC.vue"),
+    props: true,
+  },
 ];
 
 const router = createRouter({
