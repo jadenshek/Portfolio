@@ -1,0 +1,26 @@
+[
+    {
+        "year":2026,
+        "day":1,
+        "title":"Dusty Shed",
+        "url":"https://adventofcode.com/2026/day/1",
+        "brief":"Container what?",
+        "spoiler_free_commentary":"This one took me a little bit - I wanted to find a way to do this without any existing libraries to train my critical thinking skills and applying algorithms I already knew. These solutions may not be the fastest, but they get the job done!",
+        "commentary":"When I saw this problem, I immediately started thinking of - I need to use a dictionary to keep a count of how many times each container has appeared. I had a shared version of the code before running the part calculations. I first populated my counts with a first pass to get all the dictionary values of (container id, count). Once I had all the counts, I sorted the container ids by quantity - and implemented insertion sort on that key. Then I didn't need the counts anymore so I returned the list order with just the container ids.",
+        "part_one":"Once I had the list of container ids sorted by quantity, I selected the last three items and multiplied them together to form the solution",
+        "part_two":"Once I had the list of container ids sorted by quantity, I selected the first three items and multiplied them together to form the solution",
+        "github":"https://github.com/jadenshek/Advent-of-Code/blob/main/2026/Day1/program.py"
+    },
+    
+    {
+        "year":2026,
+        "day":2,
+        "title":"Dusty Shed",
+        "url":"https://adventofcode.com/2026/day/1",
+        "brief":"Container what?",
+        "spoiler_free_commentary":"",
+        "commentary":"",
+        "part_one":"Explanation of part_one",
+        "part_two":"Explanation of part_two"
+    }
+]
